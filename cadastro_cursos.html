@@ -1,0 +1,198 @@
+<!--
+aluna: Gabriela Braga Silva Marciano
+disciplina: desenvolvimento web
+atividade: tabelas e formulários em html
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cursos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eaeaea;
+        }
+
+        .campo {
+            margin-bottom: 15px;
+        }
+
+        .campo label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .opcoes label {
+            display: inline;
+            font-weight: normal;
+            margin-left: 5px;
+            margin-right: 15px;
+        }
+
+        .opcoes input {
+            width: auto;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Inscrição em Cursos</h1>
+
+        <h2>Cursos Disponíveis</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Curso</th>
+                    <th>Carga Horária</th>
+                    <th>Nível</th>
+                    <th>Modalidade</th>
+                    <th>Vagas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML e CSS</td>
+                    <td>30h</td>
+                    <td>Básico</td>
+                    <td>Online</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>40h</td>
+                    <td>Intermediário</td>
+                    <td>Presencial</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td>Banco de Dados</td>
+                    <td>35h</td>
+                    <td>Intermediário</td>
+                    <td>Online</td>
+                    <td>10</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Formulário de Inscrição</h2>
+
+        <form>
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="campo">
+                <label for="curso">Curso desejado</label>
+                <select id="curso" name="curso">
+                    <option>HTML e CSS</option>
+                    <option>JavaScript</option>
+                    <option>Banco de Dados</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label>Modalidade</label>
+                <div class="opcoes">
+                    <input type="radio" id="online" name="modalidade" value="online">
+                    <label for="online">Online</label>
+
+                    <input type="radio" id="presencial" name="modalidade" value="presencial">
+                    <label for="presencial">Presencial</label>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label>Áreas de interesse</label>
+                <div class="opcoes">
+                    <input type="checkbox" id="frontend" name="interesse" value="frontend">
+                    <label for="frontend">Front-end</label>
+
+                    <input type="checkbox" id="backend" name="interesse" value="backend">
+                    <label for="backend">Back-end</label>
+
+                    <input type="checkbox" id="dados" name="interesse" value="dados">
+                    <label for="dados">Banco de Dados</label>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="comentarios">Comentários adicionais</label>
+                <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Enviar inscrição</button>
+        </form>
+    </div>
+</body>
+
+</html>
